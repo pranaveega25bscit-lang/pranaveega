@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'screens/home_dashboard_screen.dart';
+import 'screens/rights_hub_screen.dart';
 import 'theme/app_theme.dart';
 
 class BuywiseApp extends StatefulWidget {
@@ -60,15 +62,10 @@ class _BuywiseAppState extends State<BuywiseApp> {
     ];
 
     final pages = <Widget>[
-      _ShellPlaceholder(
-        title: 'Buywise Home',
-        subtitle: 'Online shopping legal awareness & consumer protection',
-        onNavigate: (i) => setState(() => _selectedIndex = i),
+      HomeDashboardScreen(
+        onNavigateTab: (i) => setState(() => _selectedIndex = i),
       ),
-      const _ShellPlaceholder(
-        title: 'Consumer Rights',
-        subtitle: 'Shopper rights, refunds, defects & terms',
-      ),
+      const RightsHubScreen(),
       const _ShellPlaceholder(
         title: 'Shopping Safety',
         subtitle: 'Scam awareness, checklist & payment security',
@@ -153,12 +150,10 @@ class _ShellPlaceholder extends StatelessWidget {
   const _ShellPlaceholder({
     required this.title,
     required this.subtitle,
-    this.onNavigate,
   });
 
   final String title;
   final String subtitle;
-  final ValueChanged<int>? onNavigate;
 
   @override
   Widget build(BuildContext context) {
@@ -171,13 +166,6 @@ class _ShellPlaceholder extends StatelessWidget {
             Text(title, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 8),
             Text(subtitle, textAlign: TextAlign.center),
-            if (onNavigate != null) ...[
-              const SizedBox(height: 16),
-              FilledButton(
-                onPressed: () => onNavigate!(1),
-                child: const Text('Explore Rights'),
-              ),
-            ],
           ],
         ),
       ),

@@ -3,10 +3,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:buywise/app.dart';
 
 void main() {
-  testWidgets('Buywise app shell renders all 5 navigation tabs', (tester) async {
+  testWidgets('Buywise app shell renders home dashboard and all 5 tabs', (tester) async {
     await tester.pumpWidget(const BuywiseApp());
 
     expect(find.text('Buywise'), findsOneWidget);
+    expect(find.text('Shop Smart. Know Your Rights.'), findsOneWidget);
     expect(find.text('Home'), findsOneWidget);
     expect(find.text('Rights'), findsOneWidget);
     expect(find.text('Safety'), findsOneWidget);
@@ -15,6 +16,7 @@ void main() {
 
     await tester.tap(find.text('Rights'));
     await tester.pumpAndSettle();
-    expect(find.text('Consumer Rights'), findsOneWidget);
+    expect(find.text('Consumer Rights & Protections'), findsOneWidget);
+    expect(find.text('Basic Legal Rights of Online Shoppers'), findsOneWidget);
   });
 }
