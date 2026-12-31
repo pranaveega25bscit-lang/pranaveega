@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2fb1c0c] - 2026-12-31 13:28:05 IST
+
+- **Progression**: `f042d6d` --> `2fb1c0c`
+- **Old Commit Hash**: `f042d6d`
+- **New Commit Hash**: `2fb1c0c`
+- **Timestamp (IST)**: `2026-12-31 13:28:05 IST`
+- **Commit Message**: `feat(learn): add LearningHubScreen with lessons, progress tracker, quiz, and glossary`
+
+### Progression Summary
+Added LearningData containing 5 consumer awareness lessons, a 5-question assessment quiz, and a searchable consumer legal glossary.
+Built LearningHubScreen with persistent lesson completion tracking and best quiz score storage in SharedPreferences.
+Wired LearningHubScreen into the Learn tab and removed the unused placeholder widget, with lutter analyze and lutter test passing.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for learning centre, progress tracking, quiz, and legal glossary.
+
+---
 ## [0bed994] - 2026-12-31 13:26:47 IST
 
 - **Progression**: `8e1b2d4` --> `0bed994`
