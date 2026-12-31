@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'screens/home_dashboard_screen.dart';
+import 'screens/records_hub_screen.dart';
 import 'screens/rights_hub_screen.dart';
 import 'screens/safety_hub_screen.dart';
 import 'theme/app_theme.dart';
@@ -68,10 +69,7 @@ class _BuywiseAppState extends State<BuywiseApp> {
       ),
       const RightsHubScreen(),
       const SafetyHubScreen(),
-      const _ShellPlaceholder(
-        title: 'Purchase Records',
-        subtitle: 'Transactions, evidence & issue tracker',
-      ),
+      const RecordsHubScreen(),
       const _ShellPlaceholder(
         title: 'Learning Centre',
         subtitle: 'Lessons, progress tracker, quiz & legal glossary',
