@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c4fd3d7] - 2026-12-31 12:03:51 IST
+
+- **Progression**: `c81671b` --> `c4fd3d7`
+- **Old Commit Hash**: `c81671b`
+- **New Commit Hash**: `c4fd3d7`
+- **Timestamp (IST)**: `2026-12-31 12:03:51 IST`
+- **Commit Message**: `feat(safety): add SafetyHubScreen, scam/ad awareness, and persistent risk checklist`
+
+### Progression Summary
+Added StorageService using SharedPreferences for offline-first persistence across safety checks and user records.
+Added SafetyData covering misleading advertisements, fake shopping websites, and a 7-point pre-purchase safety checklist.
+Built SafetyHubScreen and wired it into the Safety tab with lutter analyze and lutter test passing.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for online shopping safety guides and interactive checklist.
+
+---
 ## [d53e3d2] - 2026-12-31 12:02:44 IST
 
 - **Progression**: `ec4570f` --> `d53e3d2`
