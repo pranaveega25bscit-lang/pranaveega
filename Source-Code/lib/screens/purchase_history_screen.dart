@@ -1,7 +1,9 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../models/purchase_record.dart';
 import '../services/storage_service.dart';
+import '../utils/record_formatter.dart';
 
 class PurchaseHistoryScreen extends StatefulWidget {
   const PurchaseHistoryScreen({super.key});
@@ -226,6 +228,16 @@ class _PurchaseHistoryScreenState extends State<PurchaseHistoryScreen> {
                         ),
                         if (r.amount.isNotEmpty)
                           Chip(label: Text(r.amount)),
+                        IconButton(
+                          tooltip: 'Copy record',
+                          icon: const Icon(Icons.copy_outlined, size: 20),
+                          onPressed: () {
+                            Clipboard.setData(ClipboardData(text: RecordFormatter.formatPurchase(r)));
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(content: Text('Purchase record copied')),
+                            );
+                          },
+                        ),
                         IconButton(
                           tooltip: 'Edit',
                           icon: const Icon(Icons.edit_outlined, size: 20),

@@ -1,7 +1,9 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../models/shopping_issue.dart';
 import '../services/storage_service.dart';
+import '../utils/record_formatter.dart';
 
 class IssuesTrackerScreen extends StatefulWidget {
   const IssuesTrackerScreen({super.key});
@@ -248,6 +250,16 @@ class _IssuesTrackerScreenState extends State<IssuesTrackerScreen> {
                               fontWeight: FontWeight.w700,
                             ),
                           ),
+                        ),
+                        IconButton(
+                          tooltip: 'Copy issue',
+                          icon: const Icon(Icons.copy_outlined, size: 20),
+                          onPressed: () {
+                            Clipboard.setData(ClipboardData(text: RecordFormatter.formatIssue(issue)));
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(content: Text('Issue summary copied')),
+                            );
+                          },
                         ),
                         IconButton(
                           tooltip: 'Edit',
