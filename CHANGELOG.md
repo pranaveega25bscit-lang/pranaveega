@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6722d01] - 2026-12-31 15:00:21 IST
+
+- **Progression**: `d600f6d` --> `6722d01`
+- **Old Commit Hash**: `d600f6d`
+- **New Commit Hash**: `6722d01`
+- **Timestamp (IST)**: `2026-12-31 15:00:21 IST`
+- **Commit Message**: `docs(readme): document Buywise architecture, modules, and build commands`
+
+### Progression Summary
+Updated Source-Code/README.md with Buywise's complete module overview, offline-first architecture, and analyze/test/APK build commands.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for Buywise documentation update.
+
+---
 ## [2b223c7] - 2026-12-31 15:00:20 IST
 
 - **Progression**: `feb1fa2` --> `2b223c7`
