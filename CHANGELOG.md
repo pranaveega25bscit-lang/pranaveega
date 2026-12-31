@@ -4,6 +4,23 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6215b65] - 2026-12-31 14:59:14 IST
+
+- **Progression**: `dcd8ce5` --> `6215b65`
+- **Old Commit Hash**: `dcd8ce5`
+- **New Commit Hash**: `6215b65`
+- **Timestamp (IST)**: `2026-12-31 14:59:14 IST`
+- **Commit Message**: `feat(search): add GlobalSearchScreen and AppBar search action across all guides and glossary`
+
+### Progression Summary
+Added GlobalSearchScreen searching across RightsData, SafetyData, DisputeData, and LearningData.glossary.
+Wired a search button into the main AppBar in lib/app.dart, verified with lutter analyze and 8 passing tests.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for global search across legal guides and glossary.
+
+---
 ## [55346b1] - 2026-12-31 14:58:34 IST
 
 - **Progression**: `95f55d6` --> `55346b1`
