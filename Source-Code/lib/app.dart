@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'screens/complaint_prep_screen.dart';
 import 'screens/dispute_guide_screen.dart';
 import 'screens/home_dashboard_screen.dart';
 import 'screens/learning_hub_screen.dart';
+import 'screens/privacy_info_screen.dart';
 import 'screens/records_hub_screen.dart';
 import 'screens/rights_hub_screen.dart';
 import 'screens/safety_hub_screen.dart';
@@ -72,6 +74,16 @@ class _BuywiseAppState extends State<BuywiseApp> {
           onOpenDisputeGuide: () {
             Navigator.of(ctx).push(
               MaterialPageRoute<void>(builder: (_) => const DisputeGuideScreen()),
+            );
+          },
+          onOpenComplaintPrep: () {
+            Navigator.of(ctx).push(
+              MaterialPageRoute<void>(builder: (_) => const ComplaintPrepScreen()),
+            );
+          },
+          onOpenPrivacy: () {
+            Navigator.of(ctx).push(
+              MaterialPageRoute<void>(builder: (_) => const PrivacyInfoScreen()),
             );
           },
         ),

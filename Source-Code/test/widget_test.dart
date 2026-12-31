@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:buywise/app.dart';
@@ -61,5 +62,22 @@ void main() {
     await tester.tap(find.text('Glossary'));
     await tester.pumpAndSettle();
     expect(find.text('Chargeback'), findsOneWidget);
+
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('Complaint Prep'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.tap(find.text('Complaint Prep'));
+    await tester.pumpAndSettle();
+    expect(find.text('Complaint Preparation'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Data & Privacy'));
+    await tester.pumpAndSettle();
+    expect(find.text('Data & Privacy Information'), findsOneWidget);
   });
 }
