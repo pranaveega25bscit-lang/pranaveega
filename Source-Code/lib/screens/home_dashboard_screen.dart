@@ -1,9 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/learning_data.dart';
 import '../data/rights_data.dart';
+import '../services/storage_service.dart';
 import 'topic_detail_screen.dart';
 
-class HomeDashboardScreen extends StatelessWidget {
+class HomeDashboardScreen extends StatefulWidget {
   const HomeDashboardScreen({
     super.key,
     required this.onNavigateTab,
@@ -16,6 +18,34 @@ class HomeDashboardScreen extends StatelessWidget {
   final VoidCallback? onOpenPrivacy;
   final VoidCallback? onOpenComplaintPrep;
   final VoidCallback? onOpenDisputeGuide;
+
+  @override
+  State<HomeDashboardScreen> createState() => _HomeDashboardScreenState();
+}
+
+class _HomeDashboardScreenState extends State<HomeDashboardScreen> {
+  final StorageService _storage = StorageService();
+  int _purchaseCount = 0;
+  int _issueCount = 0;
+  int _lessonCount = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadStats();
+  }
+
+  Future<void> _loadStats() async {
+    final purchases = await _storage.loadPurchases();
+    final issues = await _storage.loadIssues();
+    final lessons = await _storage.loadCompletedLessons();
+    if (!mounted) return;
+    setState(() {
+      _purchaseCount = purchases.length;
+      _issueCount = issues.length;
+      _lessonCount = lessons.length;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -74,7 +104,7 @@ class HomeDashboardScreen extends StatelessWidget {
                 runSpacing: 8,
                 children: [
                   FilledButton.tonalIcon(
-                    onPressed: () => onNavigateTab(1),
+                    onPressed: () => widget.onNavigateTab(1),
                     icon: const Icon(Icons.gavel_rounded, size: 18),
                     label: const Text('Explore Rights'),
                   ),
@@ -83,7 +113,7 @@ class HomeDashboardScreen extends StatelessWidget {
                       foregroundColor: scheme.onPrimary,
                       side: BorderSide(color: scheme.onPrimary.withValues(alpha: 0.55)),
                     ),
-                    onPressed: () => onNavigateTab(2),
+                    onPressed: () => widget.onNavigateTab(2),
                     icon: const Icon(Icons.checklist_rounded, size: 18),
                     label: const Text('Safety Checklist'),
                   ),
@@ -91,6 +121,34 @@ class HomeDashboardScreen extends StatelessWidget {
               ),
             ],
           ),
+        ),
+        const SizedBox(height: 14),
+        Row(
+          children: [
+            Expanded(
+              child: _StatPill(
+                label: 'Purchases',
+                value: '$_purchaseCount',
+                onTap: () => widget.onNavigateTab(3),
+              ),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: _StatPill(
+                label: 'Issues',
+                value: '$_issueCount',
+                onTap: () => widget.onNavigateTab(3),
+              ),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: _StatPill(
+                label: 'Lessons',
+                value: '$_lessonCount/${LearningData.lessons.length}',
+                onTap: () => widget.onNavigateTab(4),
+              ),
+            ),
+          ],
         ),
         const SizedBox(height: 18),
         Text(
@@ -113,25 +171,25 @@ class HomeDashboardScreen extends StatelessWidget {
                   icon: Icons.verified_user_outlined,
                   title: 'Safety Check',
                   subtitle: 'Verify before buying',
-                  onTap: () => onNavigateTab(2),
+                  onTap: () => widget.onNavigateTab(2),
                 ),
                 _QuickActionTile(
                   icon: Icons.receipt_long_outlined,
                   title: 'Log Purchase',
                   subtitle: 'Save order & invoice',
-                  onTap: () => onNavigateTab(3),
+                  onTap: () => widget.onNavigateTab(3),
                 ),
                 _QuickActionTile(
                   icon: Icons.support_agent_outlined,
                   title: 'Dispute Guide',
                   subtitle: 'Resolve seller issues',
-                  onTap: onOpenDisputeGuide ?? () => onNavigateTab(3),
+                  onTap: widget.onOpenDisputeGuide ?? () => widget.onNavigateTab(3),
                 ),
                 _QuickActionTile(
                   icon: Icons.quiz_outlined,
                   title: 'Rights Quiz',
                   subtitle: 'Test your knowledge',
-                  onTap: () => onNavigateTab(4),
+                  onTap: () => widget.onNavigateTab(4),
                 ),
               ],
             );
@@ -176,7 +234,7 @@ class HomeDashboardScreen extends StatelessWidget {
               style: textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
             ),
             TextButton(
-              onPressed: () => onNavigateTab(1),
+              onPressed: () => widget.onNavigateTab(1),
               child: const Text('View all'),
             ),
           ],
@@ -201,28 +259,71 @@ class HomeDashboardScreen extends StatelessWidget {
                 ),
               ),
             ),
-        if (onOpenComplaintPrep != null || onOpenPrivacy != null) ...[
+        if (widget.onOpenComplaintPrep != null || widget.onOpenPrivacy != null) ...[
           const SizedBox(height: 8),
           Wrap(
             spacing: 10,
             runSpacing: 8,
             children: [
-              if (onOpenComplaintPrep != null)
+              if (widget.onOpenComplaintPrep != null)
                 ActionChip(
                   avatar: const Icon(Icons.assignment_outlined, size: 18),
                   label: const Text('Complaint Prep'),
-                  onPressed: onOpenComplaintPrep,
+                  onPressed: widget.onOpenComplaintPrep,
                 ),
-              if (onOpenPrivacy != null)
+              if (widget.onOpenPrivacy != null)
                 ActionChip(
                   avatar: const Icon(Icons.privacy_tip_outlined, size: 18),
                   label: const Text('Data & Privacy'),
-                  onPressed: onOpenPrivacy,
+                  onPressed: widget.onOpenPrivacy,
                 ),
             ],
           ),
         ],
       ],
+    );
+  }
+}
+
+class _StatPill extends StatelessWidget {
+  const _StatPill({
+    required this.label,
+    required this.value,
+    required this.onTap,
+  });
+
+  final String label;
+  final String value;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Card(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(18),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          child: Column(
+            children: [
+              Text(
+                value,
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
+                      color: scheme.primary,
+                    ),
+              ),
+              Text(
+                label,
+                style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
