@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2b928bd] - 2026-12-31 13:23:19 IST
+
+- **Progression**: `b60b166` --> `2b928bd`
+- **Old Commit Hash**: `b60b166`
+- **New Commit Hash**: `2b928bd`
+- **Timestamp (IST)**: `2026-12-31 13:23:19 IST`
+- **Commit Message**: `feat(records): add PurchaseRecord model, PurchaseHistoryScreen, and RecordsHubScreen`
+
+### Progression Summary
+Added PurchaseRecord model to store product name, seller details, order number, purchase date, payment info, amount, and notes.
+Built PurchaseHistoryScreen with search, add/edit dialog, delete, and local SharedPreferences persistence.
+Built RecordsHubScreen and wired it into the Records tab with lutter analyze and lutter test passing.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for purchase documentation and history management.
+
+---
 ## [d3ba85f] - 2026-12-31 12:05:00 IST
 
 - **Progression**: `03ab332` --> `d3ba85f`
