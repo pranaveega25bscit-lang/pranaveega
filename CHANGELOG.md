@@ -4,6 +4,23 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [fe580cd] - 2026-12-31 14:57:15 IST
+
+- **Progression**: `1c6f83f` --> `fe580cd`
+- **Old Commit Hash**: `1c6f83f`
+- **New Commit Hash**: `fe580cd`
+- **Timestamp (IST)**: `2026-12-31 14:57:15 IST`
+- **Commit Message**: `feat(disputes): add HelplineCard widget with official consumer helpline copy actions`
+
+### Progression Summary
+Added HelplineCard widget displaying National Consumer Helpline (1915), Cyber Crime Helpline (1930), and E-Daakhil portal details with one-tap copy actions.
+Wired HelplineCard into DisputeGuideScreen, verified with lutter analyze and 8 passing tests.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for official helpline quick-reference widget.
+
+---
 ## [23c8823] - 2026-12-31 14:56:21 IST
 
 - **Progression**: `2859be4` --> `23c8823`
