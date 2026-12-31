@@ -41,5 +41,12 @@ void main() {
     await tester.tap(find.text('Issues'));
     await tester.pumpAndSettle();
     expect(find.text('Shopping Issues (0)'), findsOneWidget);
+
+    await tester.tap(find.text('Home'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Dispute Guide'));
+    await tester.pumpAndSettle();
+    expect(find.text('Dispute Resolution Guide'), findsOneWidget);
+    expect(find.text('Consumer Complaint Procedures & Authorities'), findsOneWidget);
   });
 }

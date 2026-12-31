@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'screens/dispute_guide_screen.dart';
 import 'screens/home_dashboard_screen.dart';
 import 'screens/records_hub_screen.dart';
 import 'screens/rights_hub_screen.dart';
@@ -64,8 +65,15 @@ class _BuywiseAppState extends State<BuywiseApp> {
     ];
 
     final pages = <Widget>[
-      HomeDashboardScreen(
-        onNavigateTab: (i) => setState(() => _selectedIndex = i),
+      Builder(
+        builder: (ctx) => HomeDashboardScreen(
+          onNavigateTab: (i) => setState(() => _selectedIndex = i),
+          onOpenDisputeGuide: () {
+            Navigator.of(ctx).push(
+              MaterialPageRoute<void>(builder: (_) => const DisputeGuideScreen()),
+            );
+          },
+        ),
       ),
       const RightsHubScreen(),
       const SafetyHubScreen(),
