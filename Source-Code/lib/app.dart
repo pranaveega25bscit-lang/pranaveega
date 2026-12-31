@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'screens/complaint_prep_screen.dart';
 import 'screens/dispute_guide_screen.dart';
+import 'screens/global_search_screen.dart';
 import 'screens/home_dashboard_screen.dart';
 import 'screens/learning_hub_screen.dart';
 import 'screens/privacy_info_screen.dart';
@@ -114,6 +115,17 @@ class _BuywiseAppState extends State<BuywiseApp> {
                 ],
               ),
               actions: [
+                Builder(
+                  builder: (ctx) => IconButton(
+                    tooltip: 'Search all guides',
+                    onPressed: () {
+                      Navigator.of(ctx).push(
+                        MaterialPageRoute<void>(builder: (_) => const GlobalSearchScreen()),
+                      );
+                    },
+                    icon: const Icon(Icons.search),
+                  ),
+                ),
                 IconButton(
                   tooltip: 'Switch theme',
                   onPressed: _cycleThemeMode,
