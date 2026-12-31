@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5875605] - 2026-12-31 13:33:24 IST
+
+- **Progression**: `5f64c89` --> `5875605`
+- **Old Commit Hash**: `5f64c89`
+- **New Commit Hash**: `5875605`
+- **Timestamp (IST)**: `2026-12-31 13:33:24 IST`
+- **Commit Message**: `feat(complaint,privacy): add ComplaintPrepScreen, PrivacyInfoScreen, and local APK server`
+
+### Progression Summary
+Built ComplaintPrepScreen with structured complaint fields, supporting documents checklist, and one-tap clipboard export.
+Built PrivacyInfoScreen explaining offline-first SharedPreferences storage and providing a local data reset option.
+Added pk/serve_apk.js and double-clickable pk/Run-Buywise-APK-Server.bat for direct localhost and LAN mobile APK downloads, with lutter analyze and lutter test passing.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for complaint preparation, privacy information, and local APK server.
+
+---
 ## [2fb1c0c] - 2026-12-31 13:28:05 IST
 
 - **Progression**: `f042d6d` --> `2fb1c0c`
