@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5af39f0] - 2026-12-31 13:24:57 IST
+
+- **Progression**: `c6bf1e0` --> `5af39f0`
+- **Old Commit Hash**: `c6bf1e0`
+- **New Commit Hash**: `5af39f0`
+- **Timestamp (IST)**: `2026-12-31 13:24:57 IST`
+- **Commit Message**: `feat(records): add EvidenceVaultScreen and IssuesTrackerScreen with persistence`
+
+### Progression Summary
+Added EvidenceItem and ShoppingIssue models with JSON serialization in SharedPreferences.
+Built EvidenceVaultScreen to organize screenshots, invoices, payment receipts, unboxing videos, and chat logs by category.
+Built IssuesTrackerScreen to record complaints, issue categories, and resolution status, and wired both into RecordsHubScreen.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for evidence organization and shopping issues tracking.
+
+---
 ## [2b928bd] - 2026-12-31 13:23:19 IST
 
 - **Progression**: `b60b166` --> `2b928bd`
