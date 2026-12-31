@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [17c826b] - 2026-12-31 14:56:21 IST
+
+- **Progression**: `3a6a66e` --> `17c826b`
+- **Old Commit Hash**: `3a6a66e`
+- **New Commit Hash**: `17c826b`
+- **Timestamp (IST)**: `2026-12-31 14:56:21 IST`
+- **Commit Message**: `test(storage): add StorageService local persistence and clear-all unit tests`
+
+### Progression Summary
+Added 	est/storage_service_test.dart verifying SharedPreferences persistence and clearAllLocalData() across safety checks, purchases, evidence, issues, drafts, lessons, and quiz scores.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for offline storage unit tests.
+
+---
 ## [0865217] - 2026-12-31 14:55:33 IST
 
 - **Progression**: `3cbffa6` --> `0865217`
