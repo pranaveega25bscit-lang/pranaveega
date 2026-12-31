@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0bed994] - 2026-12-31 13:26:47 IST
+
+- **Progression**: `8e1b2d4` --> `0bed994`
+- **Old Commit Hash**: `8e1b2d4`
+- **New Commit Hash**: `0bed994`
+- **Timestamp (IST)**: `2026-12-31 13:26:47 IST`
+- **Commit Message**: `feat(disputes): add DisputeGuideScreen and official consumer authority guides`
+
+### Progression Summary
+Added DisputeData with topic-specific dispute resolution steps, seller/platform escalation paths, and official consumer protection authorities.
+Built DisputeGuideScreen with a 4-step escalation ladder and detail navigation.
+Wired the Home Dashboard Dispute Guide action to DisputeGuideScreen and verified with lutter analyze and lutter test.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for dispute resolution and consumer authority guidance.
+
+---
 ## [5af39f0] - 2026-12-31 13:24:57 IST
 
 - **Progression**: `c6bf1e0` --> `5af39f0`
