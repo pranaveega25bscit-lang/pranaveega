@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [bdc1409] - 2026-12-31 14:28:19 IST
+
+- **Progression**: `9c896fc` --> `bdc1409`
+- **Old Commit Hash**: `9c896fc`
+- **New Commit Hash**: `bdc1409`
+- **Timestamp (IST)**: `2026-12-31 14:28:19 IST`
+- **Commit Message**: `chore(release): add Buywise v1.0.0 release APK`
+
+### Progression Summary
+Added the compiled pk/buywise-1.0.0.apk (48.88 MiB) release build to the repository so it can be downloaded directly from GitHub or served via localhost.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for adding the release APK artifact.
+
+---
 ## [5875605] - 2026-12-31 13:33:24 IST
 
 - **Progression**: `5f64c89` --> `5875605`
