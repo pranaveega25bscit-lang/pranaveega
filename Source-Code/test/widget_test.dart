@@ -18,5 +18,9 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Consumer Rights & Protections'), findsOneWidget);
     expect(find.text('Basic Legal Rights of Online Shoppers'), findsOneWidget);
+    expect(find.text('Refunds & Returns'), findsOneWidget);
+    await tester.tap(find.text('Refunds & Returns'));
+    await tester.pumpAndSettle();
+    expect(find.text('Refunds, Returns, Replacements & Cancellations'), findsOneWidget);
   });
 }
