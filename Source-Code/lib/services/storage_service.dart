@@ -9,6 +9,7 @@ class StorageService {
   static const String _issuesKey = 'buywise_issues';
   static const String _completedLessonsKey = 'buywise_completed_lessons';
   static const String _quizBestScoreKey = 'buywise_quiz_best_score';
+  static const String _complaintDraftsKey = 'buywise_complaint_drafts';
 
   Future<Set<String>> loadCheckedSafetyIds() async {
     final prefs = await SharedPreferences.getInstance();
@@ -42,6 +43,10 @@ class StorageService {
   Future<List<Map<String, dynamic>>> loadIssues() => loadJsonList(_issuesKey);
   Future<void> saveIssues(List<Map<String, dynamic>> items) => saveJsonList(_issuesKey, items);
 
+  Future<List<Map<String, dynamic>>> loadComplaintDrafts() => loadJsonList(_complaintDraftsKey);
+  Future<void> saveComplaintDrafts(List<Map<String, dynamic>> items) =>
+      saveJsonList(_complaintDraftsKey, items);
+
   Future<Set<String>> loadCompletedLessons() async {
     final prefs = await SharedPreferences.getInstance();
     return (prefs.getStringList(_completedLessonsKey) ?? const <String>[]).toSet();
@@ -70,5 +75,6 @@ class StorageService {
     await prefs.remove(_issuesKey);
     await prefs.remove(_completedLessonsKey);
     await prefs.remove(_quizBestScoreKey);
+    await prefs.remove(_complaintDraftsKey);
   }
 }

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:buywise/app.dart';
+import 'package:buywise/screens/complaint_prep_screen.dart';
 
 void main() {
   testWidgets('Buywise app shell renders home dashboard, rights, and safety checklist', (tester) async {
@@ -72,7 +73,16 @@ void main() {
     );
     await tester.tap(find.text('Complaint Prep'));
     await tester.pumpAndSettle();
-    expect(find.text('Complaint Preparation'), findsOneWidget);
+    expect(find.text('Complaint Draft & Prep'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Live Complaint Draft Preview'),
+      200,
+      scrollable: find.descendant(
+        of: find.byType(ComplaintPrepScreen),
+        matching: find.byType(Scrollable),
+      ).first,
+    );
+    expect(find.text('Live Complaint Draft Preview'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
 
