@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'screens/dispute_guide_screen.dart';
 import 'screens/home_dashboard_screen.dart';
+import 'screens/learning_hub_screen.dart';
 import 'screens/records_hub_screen.dart';
 import 'screens/rights_hub_screen.dart';
 import 'screens/safety_hub_screen.dart';
@@ -78,10 +79,7 @@ class _BuywiseAppState extends State<BuywiseApp> {
       const RightsHubScreen(),
       const SafetyHubScreen(),
       const RecordsHubScreen(),
-      const _ShellPlaceholder(
-        title: 'Learning Centre',
-        subtitle: 'Lessons, progress tracker, quiz & legal glossary',
-      ),
+      const LearningHubScreen(),
     ];
 
     return MaterialApp(
@@ -145,33 +143,6 @@ class _BuywiseAppState extends State<BuywiseApp> {
                   ),
           );
         },
-      ),
-    );
-  }
-}
-
-class _ShellPlaceholder extends StatelessWidget {
-  const _ShellPlaceholder({
-    required this.title,
-    required this.subtitle,
-  });
-
-  final String title;
-  final String subtitle;
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(24),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(title, style: Theme.of(context).textTheme.headlineSmall),
-            const SizedBox(height: 8),
-            Text(subtitle, textAlign: TextAlign.center),
-          ],
-        ),
       ),
     );
   }

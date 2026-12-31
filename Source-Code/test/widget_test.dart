@@ -48,5 +48,18 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Dispute Resolution Guide'), findsOneWidget);
     expect(find.text('Consumer Complaint Procedures & Authorities'), findsOneWidget);
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Learn'));
+    await tester.pumpAndSettle();
+    expect(find.text('Learning Centre'), findsOneWidget);
+    expect(find.text('Learning Progress: 0 / 5'), findsOneWidget);
+    await tester.tap(find.text('Quiz'));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 5'), findsOneWidget);
+    await tester.tap(find.text('Glossary'));
+    await tester.pumpAndSettle();
+    expect(find.text('Chargeback'), findsOneWidget);
   });
 }
