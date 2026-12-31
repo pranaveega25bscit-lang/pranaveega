@@ -4,6 +4,23 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [32428b6] - 2026-12-31 14:58:01 IST
+
+- **Progression**: `9249f20` --> `32428b6`
+- **Old Commit Hash**: `9249f20`
+- **New Commit Hash**: `32428b6`
+- **Timestamp (IST)**: `2026-12-31 14:58:01 IST`
+- **Commit Message**: `feat(home): add live purchase, issue, and lesson summary stats to HomeDashboardScreen`
+
+### Progression Summary
+Updated HomeDashboardScreen to load live local counts of saved purchases, logged issues, and completed lessons from StorageService.
+Added interactive _StatPill cards that navigate directly to Records or Learning Centre, verified with lutter analyze and 8 passing tests.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for live dashboard summary stats.
+
+---
 ## [fe580cd] - 2026-12-31 14:57:15 IST
 
 - **Progression**: `1c6f83f` --> `fe580cd`
