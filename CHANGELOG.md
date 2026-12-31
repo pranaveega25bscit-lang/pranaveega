@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [18c2302] - 2026-12-31 14:44:30 IST
+
+- **Progression**: `72b3441` --> `18c2302`
+- **Old Commit Hash**: `72b3441`
+- **New Commit Hash**: `18c2302`
+- **Timestamp (IST)**: `2026-12-31 14:44:30 IST`
+- **Commit Message**: `feat(complaint): add complaint draft templates, live preview, local draft saving, and updated APK`
+
+### Progression Summary
+Added 5 ready-to-use complaint templates (Refund Delay, Defective/Damaged Item, Wrong/Missing Product, Non-Delivery, Unauthorized/Fraud Charge) to ComplaintPrepScreen.
+Added a live formatted complaint draft preview, local draft saving/copying/deleting via StorageService, and updated 	est/widget_test.dart (lutter analyze and lutter test passing).
+Rebuilt and updated pk/buywise-1.0.0.apk (48.9 MB) for direct localhost and GitHub download.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for complaint draft enhancement and APK rebuild.
+
+---
 ## [bdc1409] - 2026-12-31 14:28:19 IST
 
 - **Progression**: `9c896fc` --> `bdc1409`
