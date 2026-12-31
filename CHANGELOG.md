@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d53e3d2] - 2026-12-31 12:02:44 IST
+
+- **Progression**: `ec4570f` --> `d53e3d2`
+- **Old Commit Hash**: `ec4570f`
+- **New Commit Hash**: `d53e3d2`
+- **Timestamp (IST)**: `2026-12-31 12:02:44 IST`
+- **Commit Message**: `feat(rights): add refunds, defective products, and terms & conditions guides`
+
+### Progression Summary
+Expanded RightsData with detailed educational topics for refunds, returns, replacements, and order cancellations.
+Added consumer protection guidance for defective, damaged, and incorrect products, plus a guide on reading online shopping Terms & Conditions.
+Updated 	est/widget_test.dart to verify category filtering on RightsHubScreen with lutter analyze and lutter test passing.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for refunds, defective products, and terms awareness sections.
+
+---
 ## [4f3284c] - 2026-12-31 12:00:44 IST
 
 - **Progression**: `5507295` --> `4f3284c`
