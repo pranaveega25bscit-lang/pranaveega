@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/dispute_data.dart';
+import '../widgets/helpline_card.dart';
 import 'topic_detail_screen.dart';
 
 class DisputeGuideScreen extends StatelessWidget {
@@ -55,6 +56,8 @@ class DisputeGuideScreen extends StatelessWidget {
               ),
             ),
           ),
+          const SizedBox(height: 4),
+          const HelplineCard(),
         ],
       ),
     );
