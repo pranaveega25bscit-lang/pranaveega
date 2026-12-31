@@ -31,5 +31,15 @@ void main() {
     await tester.tap(find.text('Risk Checklist'));
     await tester.pumpAndSettle();
     expect(find.text('Pre-Purchase Readiness: 0 / 7'), findsOneWidget);
+
+    await tester.tap(find.text('Records'));
+    await tester.pumpAndSettle();
+    expect(find.text('Purchase & Evidence Records'), findsOneWidget);
+    await tester.tap(find.text('Evidence'));
+    await tester.pumpAndSettle();
+    expect(find.text('Evidence Organizer (0)'), findsOneWidget);
+    await tester.tap(find.text('Issues'));
+    await tester.pumpAndSettle();
+    expect(find.text('Shopping Issues (0)'), findsOneWidget);
   });
 }

@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'evidence_vault_screen.dart';
+import 'issues_tracker_screen.dart';
 import 'purchase_history_screen.dart';
 
 class RecordsHubScreen extends StatefulWidget {
@@ -41,19 +43,9 @@ class _RecordsHubScreenState extends State<RecordsHubScreen> {
         if (_segment == 0)
           const PurchaseHistoryScreen()
         else if (_segment == 1)
-          const Card(
-            child: Padding(
-              padding: EdgeInsets.all(20),
-              child: Text('Evidence Vault — coming in the next milestone.'),
-            ),
-          )
+          const EvidenceVaultScreen()
         else
-          const Card(
-            child: Padding(
-              padding: EdgeInsets.all(20),
-              child: Text('Shopping Issues Tracker — coming in the next milestone.'),
-            ),
-          ),
+          const IssuesTrackerScreen(),
       ],
     );
   }
