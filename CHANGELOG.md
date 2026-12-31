@@ -4,6 +4,23 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [55346b1] - 2026-12-31 14:58:34 IST
+
+- **Progression**: `95f55d6` --> `55346b1`
+- **Old Commit Hash**: `95f55d6`
+- **New Commit Hash**: `55346b1`
+- **Timestamp (IST)**: `2026-12-31 14:58:34 IST`
+- **Commit Message**: `feat(records): add RecordFormatter and one-tap copy for purchases and issues`
+
+### Progression Summary
+Added RecordFormatter utility to format PurchaseRecord and ShoppingIssue entries into clean shareable summaries.
+Added one-tap clipboard copy buttons to PurchaseHistoryScreen and IssuesTrackerScreen, verified with lutter analyze and 8 passing tests.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for record formatting and clipboard export.
+
+---
 ## [32428b6] - 2026-12-31 14:58:01 IST
 
 - **Progression**: `9249f20` --> `32428b6`
