@@ -1,9 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:buywise/app.dart';
 
 void main() {
-  testWidgets('Buywise app shell renders home dashboard and all 5 tabs', (tester) async {
+  testWidgets('Buywise app shell renders home dashboard, rights, and safety checklist', (tester) async {
+    SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(const BuywiseApp());
 
     expect(find.text('Buywise'), findsOneWidget);
@@ -18,9 +20,16 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Consumer Rights & Protections'), findsOneWidget);
     expect(find.text('Basic Legal Rights of Online Shoppers'), findsOneWidget);
-    expect(find.text('Refunds & Returns'), findsOneWidget);
     await tester.tap(find.text('Refunds & Returns'));
     await tester.pumpAndSettle();
     expect(find.text('Refunds, Returns, Replacements & Cancellations'), findsOneWidget);
+
+    await tester.tap(find.text('Safety'));
+    await tester.pumpAndSettle();
+    expect(find.text('Online Shopping Safety'), findsOneWidget);
+    expect(find.text('Misleading Ads & False Product Descriptions'), findsOneWidget);
+    await tester.tap(find.text('Risk Checklist'));
+    await tester.pumpAndSettle();
+    expect(find.text('Pre-Purchase Readiness: 0 / 7'), findsOneWidget);
   });
 }

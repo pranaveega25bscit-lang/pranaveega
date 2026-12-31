@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'screens/home_dashboard_screen.dart';
 import 'screens/rights_hub_screen.dart';
+import 'screens/safety_hub_screen.dart';
 import 'theme/app_theme.dart';
 
 class BuywiseApp extends StatefulWidget {
@@ -66,10 +67,7 @@ class _BuywiseAppState extends State<BuywiseApp> {
         onNavigateTab: (i) => setState(() => _selectedIndex = i),
       ),
       const RightsHubScreen(),
-      const _ShellPlaceholder(
-        title: 'Shopping Safety',
-        subtitle: 'Scam awareness, checklist & payment security',
-      ),
+      const SafetyHubScreen(),
       const _ShellPlaceholder(
         title: 'Purchase Records',
         subtitle: 'Transactions, evidence & issue tracker',
