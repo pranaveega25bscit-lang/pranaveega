@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4f3284c] - 2026-12-31 12:00:44 IST
+
+- **Progression**: `5507295` --> `4f3284c`
+- **Old Commit Hash**: `5507295`
+- **New Commit Hash**: `4f3284c`
+- **Timestamp (IST)**: `2026-12-31 12:00:44 IST`
+- **Commit Message**: `feat(home,rights): add HomeDashboardScreen and Consumer Rights hub`
+
+### Progression Summary
+Added AwarenessTopic model and RightsData covering core online shopper legal rights and clear pricing protections.
+Built HomeDashboardScreen with an awareness hero banner, quick-tool grid, shopper tip, and featured rights cards.
+Built RightsHubScreen and TopicDetailScreen with search and category filtering, verified with lutter analyze and lutter test.
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for Home Dashboard and Consumer Rights implementation.
+
+---
 ## [3710b86] - 2026-12-31 11:57:16 IST
 
 - **Progression**: `a95a8d8` --> `3710b86`
