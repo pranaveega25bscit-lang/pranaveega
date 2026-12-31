@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0865217] - 2026-12-31 14:55:33 IST
+
+- **Progression**: `3cbffa6` --> `0865217`
+- **Old Commit Hash**: `3cbffa6`
+- **New Commit Hash**: `0865217`
+- **Timestamp (IST)**: `2026-12-31 14:55:33 IST`
+- **Commit Message**: `test(models): add JSON round-trip unit tests for PurchaseRecord, EvidenceItem, and ShoppingIssue`
+
+### Progression Summary
+Added 	est/models_test.dart covering JSON serialization and deserialization for PurchaseRecord, EvidenceItem, and ShoppingIssue (3 passing unit tests).
+
+### Keylogger Report
+Keylogger log files in setup/keylogger/Windows/logs/ remain untracked and unmodified.
+Progression recorded for data model unit tests.
+
+---
 ## [18c2302] - 2026-12-31 14:44:30 IST
 
 - **Progression**: `72b3441` --> `18c2302`
